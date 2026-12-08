@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_description">Unscroll watches which app is open and sends you to the home screen when your session time in a watched app runs out. It does not read anything on screen.</string>
+</resources>
